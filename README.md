@@ -176,7 +176,7 @@ Example:
 ```
 {
 "email":"admin@juice-sh.op",
-"password":"§password§"
+"password":"§§"
 }
 ```
 

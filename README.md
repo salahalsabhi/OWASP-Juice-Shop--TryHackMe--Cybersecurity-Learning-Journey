@@ -2,7 +2,7 @@
 
 I completed OWASP Juice Shop room on TryHackMe! This room uses the Juice Shop vulnerable web application to learn how to identify and exploit common web application vulnerabilities.
 
-# 🍹 OWASP Juice Shop — TryHackMe Walkthrough
+# 🍹 Walkthrough
 
 > A comprehensive walkthrough documenting my completion of the **OWASP Juice Shop** room on **TryHackMe**. This room introduces some of the most common web application vulnerabilities using a deliberately insecure application based on the OWASP Top 10.
 

@@ -609,7 +609,7 @@ This room serves as a solid foundation for anyone pursuing web application penet
 
 ---
 
-Linkedin:[
+Linkedin:[https://www.linkedin.com/feed/update/urn:li:activity:7476975960949567488/]
 
 X:[https://x.com/charisma1385/status/2071204559381287098]
 
